@@ -35,6 +35,16 @@ const socialLinks: SocialLinkItem[] = [
         external: true,
     },
     {
+        href: 'https://leetcode.com/u/Kp2k6JBbcO/',
+        label: 'LeetCode',
+        icon: (
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" style={{ color: '#FFA116' }}>
+                <path d="M13.483 0a1.08 1.08 0 0 0-.776.322L2.908 10.12a1.08 1.08 0 0 0 0 1.528l9.799 9.798a1.08 1.08 0 0 0 1.527 0l2.797-2.797a1.08 1.08 0 0 0 0-1.528l-1.527-1.527-2.034 2.034-7.764-7.764 7.764-7.764 2.034 2.034 1.527-1.527a1.08 1.08 0 0 0 0-1.528L14.234.322A1.08 1.08 0 0 0 13.483 0Zm4.31 8.131a1.08 1.08 0 0 0-.764.317l-1.018 1.018 1.527 1.527 1.018-1.018a1.08 1.08 0 0 0 0-1.527 1.08 1.08 0 0 0-.763-.317ZM12.12 8.956l-1.527 1.527 2.035 2.034-2.035 2.035 1.527 1.527 3.562-3.562-3.562-3.561Z" />
+            </svg>
+        ),
+        external: true,
+    },
+    {
         href: 'mailto:farhanmohammad.0125@gmail.com',
         label: 'Email',
         icon: (

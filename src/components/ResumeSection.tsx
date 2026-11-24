@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { triggerCVDownload } from '@/utils/cv-tracker';
@@ -42,10 +42,10 @@ export default function ResumeSection() {
                                         <div className="timeline-year">2023 - 2027</div>
                                     </div>
                                     <div className="timeline-right-part">
-                                        <h4 className="timeline-title">Bachelor of Technology in Computer Science Engineering</h4>
+                                        <h4 className="timeline-title">B.E. in Computer Science Engineering</h4>
                                         <p className="timeline-institution">BMS College of Engineering, Bangalore</p>
                                         <p className="timeline-description">
-                                            Ranked <strong>COMEDK 600</strong>, majoring in Computer Science with hands-on experience in full-stack development, backend systems, REST APIs, authentication, databases, cloud deployment, browser extensions, and machine learning tools.
+                                            Expected <strong>2027</strong>. Building hands-on experience across full-stack development, backend systems, REST APIs, authentication, databases, cloud deployment, browser extensions, and generative AI.
                                         </p>
                                     </div>
                                 </div>
@@ -55,10 +55,10 @@ export default function ResumeSection() {
                                         <div className="timeline-year">2020 - 2023</div>
                                     </div>
                                     <div className="timeline-right-part">
-                                        <h4 className="timeline-title">Narayana Institutions</h4>
-                                        <p className="timeline-institution">Engineering Entrance Preparation</p>
+                                        <h4 className="timeline-title">Narayana Junior College</h4>
+                                        <p className="timeline-institution">Class XII (CBSE) — Hyderabad</p>
                                         <p className="timeline-description">
-                                            Completed JEE Advanced preparation with a final rank of <strong>17,000</strong> and achieved <strong>98 percentile</strong> on JEE Main. Focused studies in mathematics, physics, and chemistry for competitive engineering entrance exams.
+                                            Scored <strong>89%</strong> in Class XII, achieved <strong>98 percentile</strong> in JEE Main, and secured a <strong>791</strong> COMEDK rank.
                                         </p>
                                     </div>
                                 </div>
@@ -68,9 +68,10 @@ export default function ResumeSection() {
                                         <div className="timeline-year">2016 - 2020</div>
                                     </div>
                                     <div className="timeline-right-part">
-                                        <h4 className="timeline-title">Sainik School </h4>
-                                        <p className="timeline-institution">Secondary School Education</p>
+                                        <h4 className="timeline-title">Sainik School Kalikiri</h4>
+                                        <p className="timeline-institution">Class X (CBSE) — Kalikiri</p>
                                         <div className="timeline-description">
+                                            <div className="achievement-badge">96% in Class X</div>
                                             <div className="achievement-badge">🏐 Captain — Volleyball Team</div>
                                             <div className="achievement-badge">🏆 Debate Champion</div>
                                             <div className="achievement-badge">🎤 Elocution Champion</div>
@@ -108,22 +109,6 @@ export default function ResumeSection() {
                                     </div>
                                 </div>
 
-                                <div className="experience-entry">
-                                    <div className="experience-employer-row">
-                                        <div className="experience-employer">
-                                            Utsav'25 — BMSCE
-                                            <span className="experience-address"> – Bangalore, India</span>
-                                        </div>
-                                        <div className="experience-duration">May 2025</div>
-                                    </div>
-                                    <div className="experience-job-title">Event Coordinator, Deathscape</div>
-                                    <p className="experience-description">
-                                        Led the setup of an interactive escape-room environment using lasers and sensor-based systems. Programmed C code for sensor-controlled colour transitions, enabling real-time dynamic user interaction.
-                                    </p>
-                                    <div className="experience-achievement">
-                                        <strong>Achievement:</strong> Coordinated logistics and team efforts on the ground to ensure seamless event execution and an engaging visitor experience.
-                                    </div>
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -195,7 +180,7 @@ export default function ResumeSection() {
                             <h3 className="resume-group-title">SKILLS</h3>
                             <div className="skill-item">
                                 <div className="skill-header">
-                                    <span className="skill-name"><strong>Languages:</strong> JavaScript, C++, SQL</span>
+                                    <span className="skill-name"><strong>Languages:</strong> Python, C++, JavaScript, SQL</span>
                                     <span className="skill-percentage">90%</span>
                                 </div>
                                 <div className="skill-bar">
@@ -204,7 +189,7 @@ export default function ResumeSection() {
                             </div>
                             <div className="skill-item">
                                 <div className="skill-header">
-                                    <span className="skill-name"><strong>Backend &amp; Databases:</strong> Node.js, Express.js, MongoDB, MySQL, REST APIs, WebSockets, Firebase</span>
+                                    <span className="skill-name"><strong>AI &amp; GenAI:</strong> RAG, LLM APIs, prompt engineering, embeddings, semantic search, FAISS</span>
                                     <span className="skill-percentage">100%</span>
                                 </div>
                                 <div className="skill-bar">
@@ -213,7 +198,7 @@ export default function ResumeSection() {
                             </div>
                             <div className="skill-item">
                                 <div className="skill-header">
-                                    <span className="skill-name"><strong>Frontend:</strong> React.js, HTML5, CSS3, TailwindCSS</span>
+                                    <span className="skill-name"><strong>Backend &amp; Databases:</strong> FastAPI, Node.js, Express.js, REST APIs, MongoDB, MySQL, Firebase, WebSockets</span>
                                     <span className="skill-percentage">90%</span>
                                 </div>
                                 <div className="skill-bar">
@@ -222,7 +207,7 @@ export default function ResumeSection() {
                             </div>
                             <div className="skill-item">
                                 <div className="skill-header">
-                                    <span className="skill-name"><strong>Authentication &amp; Security:</strong> JWT, Google OAuth, bcrypt, Role-Based Access Control</span>
+                                    <span className="skill-name"><strong>Cloud &amp; DevOps:</strong> Google Cloud, Cloud Run, Cloud Build, GKE, Compute Engine, Cloud Storage, Cloud Functions</span>
                                     <span className="skill-percentage">95%</span>
                                 </div>
                                 <div className="skill-bar">
@@ -231,7 +216,7 @@ export default function ResumeSection() {
                             </div>
                             <div className="skill-item">
                                 <div className="skill-header">
-                                    <span className="skill-name"><strong>APIs &amp; Architecture:</strong> Server-Sent Events, CRUD Operations, MVC Architecture, Manifest V3</span>
+                                    <span className="skill-name"><strong>Frontend:</strong> React.js, HTML5, CSS3, Tailwind CSS</span>
                                     <span className="skill-percentage">85%</span>
                                 </div>
                                 <div className="skill-bar">
@@ -240,11 +225,20 @@ export default function ResumeSection() {
                             </div>
                             <div className="skill-item">
                                 <div className="skill-header">
-                                    <span className="skill-name"><strong>Data &amp; Machine Learning:</strong> scikit-learn, NumPy, Pandas</span>
+                                    <span className="skill-name"><strong>Authentication &amp; Security:</strong> JWT, Google OAuth, bcrypt, RBAC</span>
                                     <span className="skill-percentage">95%</span>
                                 </div>
                                 <div className="skill-bar">
                                     <div className="skill-bar-fill" style={{ width: '95%' }}></div>
+                                </div>
+                            </div>
+                            <div className="skill-item">
+                                <div className="skill-header">
+                                    <span className="skill-name"><strong>Developer Tools:</strong> Linux, Git, GitHub, NGINX, Manifest V3</span>
+                                    <span className="skill-percentage">90%</span>
+                                </div>
+                                <div className="skill-bar">
+                                    <div className="skill-bar-fill" style={{ width: '90%' }}></div>
                                 </div>
                             </div>
                             <div style={{ marginTop: '2rem', textAlign: 'right' }}>

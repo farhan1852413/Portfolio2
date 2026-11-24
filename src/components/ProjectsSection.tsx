@@ -24,6 +24,14 @@ type Project = {
 };
 const projects: Project[] = [
     {
+        id: 19,
+        title: 'ResolveIQ – Agentic Enterprise IT Support',
+        description: 'A multi-agent IT support system that classifies, resolves, and escalates tickets using Google ADK and Gemini. It combines RAG over enterprise data with persistent agent state, secure APIs, evaluation metrics, and detailed observability.',
+        tech: ['Python', 'Google ADK', 'Gemini', 'FastAPI', 'RAG', 'FAISS', 'Vertex AI', 'Cloud Run', 'OpenTelemetry'],
+        category: 'personal' as ProjectCategory,
+        year: '2026',
+    },
+    {
         id: 1,
         title: 'FIFA World Cup 2026 Prediction Pool',
         description: ' a real-time predictions app where you and your friends compete to predict World Cup match scores. Earn points for correct winners and exact scores, climb the leaderboard, and create private leagues to compete within your group. Built with React, Firebase, and live FIFA match data.',
