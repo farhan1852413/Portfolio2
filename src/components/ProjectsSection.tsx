@@ -29,6 +29,8 @@ const projects: Project[] = [
         description: 'A multi-agent IT support system that classifies, resolves, and escalates tickets using Google ADK and Gemini. It combines RAG over enterprise data with persistent agent state, secure APIs, evaluation metrics, and detailed observability.',
         tech: ['Python', 'Google ADK', 'Gemini', 'FastAPI', 'RAG', 'FAISS', 'Vertex AI', 'Cloud Run', 'OpenTelemetry'],
         category: 'personal' as ProjectCategory,
+        screenshot: '/images/resolveiq.png',
+        demoUrl: 'https://support-ticket-system-sage.vercel.app',
         year: '2026',
     },
     {
